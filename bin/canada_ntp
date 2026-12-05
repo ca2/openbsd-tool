@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+doas rdate time.nrc.ca
+
+
+
